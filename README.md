@@ -15,7 +15,11 @@ Because Oracle 11g does not support IDENTITY columns, categories use a SEQUENCE 
   - Category price statistics
 
 ## How to run (SQL*Plus)
-1. Connect: `conn system@xe`
-2. Run: `@chickfila_inventory_oracle11g.sql`
 
-Expected result: `products_loaded = 26` and `categories_loaded = 3`.
+1. Connect:
+sqlplus / as sysdba
+
+2. Run:
+@chickfila_inventory_oracle11g.sql
+
+Expected result: products_loaded = 26 and categories_loaded = 3.
